@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef1f6;
+  margin: 0;
+  padding: 24px;
+}
+
+.card {
+  background: white;
+  width: 560px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+}
+
+#claim-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#claim-form input,
+#claim-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Red border on fields that failed validation */
+.invalid {
+  border: 2px solid #e03131;
+}
+
+.error_text {
+  color: #e03131;
+  font-size: 13px;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.hidden {
+  display: none;
+}
+
+#submit-btn {
+  margin-top: 12px;
+  padding: 14px;
+  background: #1c7ed6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#submit-btn:disabled {
+  background: #a5c8eb;
+  cursor: not-allowed;
+}
+
+#status.success { color: #2b8a3e; }
+#status.error   { color: #e03131; }
+
+/* Mobile: the card should take the full width */
+@media (max-width 600px) {
+  .card {
+    width: 100%;
+    padding: 16px;
+  }
+}
